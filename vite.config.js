@@ -6,6 +6,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 export default defineConfig({
   plugins: [
     react(),
+
     VitePWA({
       registerType: 'autoUpdate',
 
@@ -24,6 +25,7 @@ export default defineConfig({
         orientation: 'portrait',
         start_url: '/',
         scope: '/',
+
         icons: [
           {
             src: '/pwa-192x192.png',
@@ -48,13 +50,17 @@ export default defineConfig({
         runtimeCaching: [
           {
             urlPattern: /\/musik-belajar\.mp3$/,
+
             handler: 'CacheFirst',
+
             options: {
               cacheName: 'musik-belajar',
+
               expiration: {
                 maxEntries: 1,
                 maxAgeSeconds: 30 * 24 * 60 * 60
               },
+
               cacheableResponse: {
                 statuses: [0, 200]
               }
@@ -63,5 +69,19 @@ export default defineConfig({
         ]
       }
     })
-  ]
+  ],
+
+  // Konfigurasi server Vite
+  server: {
+    host: '0.0.0.0',
+
+    port: 5173,
+
+    proxy: {
+      '/api': {
+        target: 'http://127.0.0.1:3001',
+        changeOrigin: true
+      }
+    }
+  }
 })

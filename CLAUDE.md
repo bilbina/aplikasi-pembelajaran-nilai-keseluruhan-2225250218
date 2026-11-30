@@ -6,7 +6,7 @@ File ini menjadi panduan utama Claude Code ketika mengembangkan aplikasi. Sebelu
 
 - **Nama aplikasi:** Jelajah Matematika
 - **Tagline:** Petualangan Seru Belajar Aritmetika Sosial
-- **Pengembang:** Adelilya Salsha
+- **Pengembang:** Bilbina Azizi Amarinova
 - **NIM:** 2225250218
 - **Program Studi:** Pendidikan Matematika
 - **Universitas:** Universitas Sultan Ageng Tirtayasa
